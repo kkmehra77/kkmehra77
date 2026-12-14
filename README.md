@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there, I'm Kirpal 👋
 
-<!--
-**kkmehra77/kkmehra77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Currently learning **Python** on my journey to become a **Data Scientist**.  
+📊 Exploring data cleaning, exploratory data analysis (**EDA**), statistics, and machine learning.  
+📍 Based in India | Open to learning collaborations & feedback.
 
-Here are some ideas to get you started:
+#### 🛠️ Tools & Skills I'm Learning
+- **Languages:** Python
+- **Data Libraries:** NumPy, Pandas, Matplotlib, Seaborn
+- **Tools:** SQL,Power BI, Excel,Jupyter Notebook, VS Code, Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📂 What You'll Find Here
+- **Python & Data Practice:** Daily/weekly exercises, notebooks, and small scripts.
+- **Mini Data Projects:** Clean datasets, clear charts, and step-by-step findings.
+
+#### 📈 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api/https://github.com/kkmehra77/)
